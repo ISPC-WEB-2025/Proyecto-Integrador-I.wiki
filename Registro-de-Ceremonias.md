@@ -30,7 +30,8 @@ Durante la primera reunión del equipo, se llevó a cabo un avance significativo
 ### 👥 Entradas de la Daily Stand-up – Sprint 0
 
 🧑‍💻 Miembro: Maria Elena Haydee Ponce
-Tareas realizadas / por realizar:
+
+Tareas realizadas:
 
 * Asistí a la reunión inicial y participé activamente en la planificación.
 * Abrí algunos issues en el Project Board.
