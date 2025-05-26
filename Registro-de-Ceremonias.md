@@ -26,3 +26,16 @@ Durante la primera reunión del equipo, se llevó a cabo un avance significativo
 * ✅ Asignación de roles temporales para coordinar tareas técnicas y organizativas.
 
 * ✅ Asignación del Sprint 0 mediante la funcionalidad de Milestones, con una estimación tentativa de finalización para cerrar la planificación inicial.
+
+### 👥 Entradas de la Daily Stand-up – Sprint 0
+
+🧑‍💻 Miembro: Maria Elena Haydee Ponce
+Tareas realizadas / por realizar:
+
+* Asistí a la reunión inicial y participé activamente en la planificación.
+* Abrí algunos issues en el Project Board.
+* Empecé a trabajar en las primeras historias de usuario.
+* Ayudé a crear el repositorio y a invitar al resto del equipo.
+* Asigné issues y colaboré en la estructura del Kanban.
+* Participé en la creación del README.md inicial.
+* Comencé a trabajar en la rama personal para futuras pruebas.
