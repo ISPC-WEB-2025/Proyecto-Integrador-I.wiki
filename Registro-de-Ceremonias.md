@@ -41,6 +41,18 @@ Tareas realizadas:
 * Participé en la creación del README.md inicial.
 * Comencé a trabajar en la rama personal para futuras pruebas.
 
+
+🧑‍💻 Miembro: Miguel Angel Flores
+Tareas realizadas:
+
+* Contribuí activamente en la sesión de planificación conjunta para definir la dirección estratégica del proyecto.
+* Facilité la colaboración en la reunión de planificación, alineando al equipo hacia objetivos comunes.
+* Impulsé el seguimiento del progreso mediante la creación sistemática de issues en el Project Board.
+* Colaboré en la configuración inicial del repositorio y la integración del equipo, asegurando un inicio de proyecto fluido.
+* Colaboré en la elaboración del README.md, mejorando la documentación y la onboarding para nuevos miembros.
+* Establecí una rama dedicada a pruebas para garantizar la estabilidad y la calidad del código desde las primeras etapas.
+
+
 🧑‍💻 Miembro: Aylén Carolina Bartolino Luna
 
 Tareas realizadas:
@@ -52,4 +64,8 @@ Tareas realizadas:
 * Empecé a trabajar en las primeras historias de usuario.
 * Participé en la creación del README.md.
 * Comencé con la rama personal para realizar pruebas.
+
+
+
+
 
