@@ -67,7 +67,7 @@ Tareas realizadas:
 * Comencé con la rama personal para realizar pruebas.
 
 
-##📅 Segunda Reunión – Lunes 26
+## 📅 Segunda Reunión – Lunes 26
 
 
 
