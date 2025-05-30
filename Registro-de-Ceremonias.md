@@ -43,6 +43,7 @@ Tareas realizadas:
 
 
 🧑‍💻 Miembro: Miguel Angel Flores
+
 Tareas realizadas:
 
 * Contribuí activamente en la sesión de planificación conjunta para definir la dirección estratégica del proyecto.
@@ -65,6 +66,8 @@ Tareas realizadas:
 * Participé en la creación del README.md.
 * Comencé con la rama personal para realizar pruebas.
 
+
+##📅 Segunda Reunión – Lunes 26
 
 
 
