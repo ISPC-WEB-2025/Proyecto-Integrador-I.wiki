@@ -40,3 +40,16 @@ Tareas realizadas:
 * Asigné issues y colaboré en la estructura del Kanban.
 * Participé en la creación del README.md inicial.
 * Comencé a trabajar en la rama personal para futuras pruebas.
+
+🧑‍💻 Miembro: Aylén Carolina Bartolino Luna
+
+Tareas realizadas:
+
+* Asistí a la reunión y participé en la planificación conjunta.
+* Abrí varios issues en el Project Board.
+* Colaboré en la creación del repositorio y en la invitación del resto del equipo.
+* Asigné issues y participé en la estructura del Kanban.
+* Empecé a trabajar en las primeras historias de usuario.
+* Participé en la creación del README.md.
+* Comencé con la rama personal para realizar pruebas.
+
