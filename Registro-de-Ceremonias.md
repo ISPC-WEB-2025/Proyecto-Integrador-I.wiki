@@ -67,8 +67,14 @@ Tareas realizadas:
 * Comencé con la rama personal para realizar pruebas.
 
 
-## 📅 Segunda Reunión – Lunes 26
+🧑‍💻 Miembro: Brenda Pogliano
 
+Tareas realizadas:
 
-
-
+* Asistí a la reunión inicial y participé activamente en la planificación.
+* Abrí algunos issues en el Project Board.
+* Empecé a trabajar en las primeras historias de usuario.
+* Ayudé a crear el repositorio y a invitar al resto del equipo.
+* Asigné issues y colaboré en la estructura del Kanban.
+* Participé en la creación del README.md inicial.
+* Comencé a trabajar en la rama personal para futuras pruebas.
